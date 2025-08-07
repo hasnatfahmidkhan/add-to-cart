@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Auto Show Hide Alert</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <section>
+      <h2 style="text-align: center; margin-bottom: 20px">
+        Featured Electronic Items
+      </h2>
+
+      <div class="card-container">
+        <!-- Card 1 -->
+        <div class="card">
+          <img
+            src="https://images.pexels.com/photos/205421/pexels-photo-205421.jpeg?auto=compress&cs=tinysrgb&dpr=1&w=500"
+            alt="Smartphone"
+          />
+          <div class="card-body">
+            <div class="card-title">Smartphone</div>
+            <div class="card-description">
+              6.5" display, 128GB storage, Dual camera.
+            </div>
+            <button class="addToCart">Add to Cart</button>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="card">
+          <img
+            src="https://images.pexels.com/photos/205421/pexels-photo-205421.jpeg?auto=compress&cs=tinysrgb&dpr=1&w=500"
+            alt="Laptop"
+          />
+          <div class="card-body">
+            <div class="card-title">Laptop</div>
+            <div class="card-description">
+              Intel i5, 8GB RAM, 512GB SSD, 15.6" screen.
+            </div>
+            <button class="addToCart">Add to Cart</button>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="card">
+          <img
+            src="https://images.pexels.com/photos/205421/pexels-photo-205421.jpeg?auto=compress&cs=tinysrgb&dpr=1&w=500"
+            alt="Headphones"
+          />
+          <div class="card-body">
+            <div class="card-title">Wireless Headphones</div>
+            <div class="card-description">
+              Noise canceling, Bluetooth 5.0, 30h battery.
+            </div>
+            <button class="addToCart">Add to Cart</button>
+          </div>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="card">
+          <img
+            src="https://cmf.com.bd/wp-content/uploads/2024/09/CMF-BY-NOTHING-Watch-Pro-Smartwatch-Silver-1.jpg"
+            alt="Smart Watch"
+          />
+          <div class="card-body">
+            <div class="card-title">Smart Watch</div>
+            <div class="card-description">
+              Heart rate monitor, GPS, waterproof design.
+            </div>
+            <button class="addToCart">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+    </section>
+    <div class="alert" id="alertBox">
+      ✅ Success! Added To The Card.
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
